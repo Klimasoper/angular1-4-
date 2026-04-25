@@ -1,0 +1,58 @@
+<div class="page">
+  <!-- FLOATING HEADER -->
+  <header class="floating-header">
+    <div class="header-content">
+      <p class="header-text">Get an Estimate for Workspace</p>
+    </div>
+  </header>
+  <!-- MAIN CONTENT -->
+  <main class="main-content">
+    <h1 class="section-title">Post Your Requirements</h1>
+    <p class="section-subtitle">
+      Please fill the form below to receive a quote for workspace.
+      Please add all the details required.
+    </p>
+    <!-- FORM CARD -->
+    <form (submit)="handleSubmit($event)" class="form-wrapper">
+      <div class="form-card">
+        <h2 class="card-title">Contact details</h2>
+        <p class="card-subtitle">
+          Please fill your information so we can get in touch with you.
+        </p>
+        <div class="card-divider"></div>
+        <div class="inputs-list">
+          <app-input
+            label="Name"
+            type="text"
+            name="name"
+            placeholder="Your full name"
+            [(value)]="formData.name"
+          ></app-input>
+          <app-input
+            label="Phone Number"
+            type="tel"
+            name="phone"
+            placeholder="+7 (___) ___-__-__"
+            [(value)]="formData.phone"
+          ></app-input>
+          <app-input
+            label="Email"
+            type="email"
+            name="email"
+            placeholder="example@mail.com"
+            [(value)]="formData.email"
+          ></app-input>
+          <app-input
+            label="Date"
+            type="date"
+            name="date"
+            [(value)]="formData.date"
+          ></app-input>
+        </div>
+      </div>
+      <div class="submit-wrapper">
+        <app-button text="Submit" type="submit"></app-button>
+      </div>
+    </form>
+  </main>
+</div>

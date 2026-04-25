@@ -1,0 +1,21 @@
+.btn-submit {
+  height: 52px;
+  padding: 0 56px;
+  background: linear-gradient(to right, #9e96f2, #ec31f0);
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(158, 150, 242, 0.3);
+}
+.btn-submit:hover {
+  background: linear-gradient(to right, #8d84e8, #d82ade);
+  box-shadow: 0 4px 16px rgba(236, 49, 240, 0.3);
+}
+.btn-submit:active {
+  transform: scale(0.98);
+}

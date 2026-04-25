@@ -1,0 +1,14 @@
+<div class="input-wrapper">
+  <label [attr.for]="name" class="input-label">
+    {{ label }}
+  </label>
+  <input
+    [id]="name"
+    [name]="name"
+    [type]="type"
+    [placeholder]="placeholder"
+    [value]="value"
+    (input)="onInput($event)"
+    class="input-field"
+  />
+</div>
